@@ -58,9 +58,6 @@ More experiments in retrieval, agents, and MCP at **[Mando'a Labs](https://githu
 
 **Microsoft:** Azure Developer Associate · Azure Fundamentals · Azure Data Fundamentals
 
-<details>
-<summary>All credentials (auto-updated from Credly)</summary>
-
 <div id="certifications" align="left">
     <img src='badges/github_azuredevops_to_github_migrations_delivery_credential.png' alt='github_azuredevops_to_github_migrations_delivery_credential.png'>
     <img src='badges/github_azuredevops_to_github_migrations_partner_delivery_credential.png' alt='github_azuredevops_to_github_migrations_partner_delivery_credential.png'>
@@ -91,8 +88,6 @@ More experiments in retrieval, agents, and MCP at **[Mando'a Labs](https://githu
     <img src='badges/microsoft_microsoft_certified_azure_fundamentals.png' alt='microsoft_microsoft_certified_azure_fundamentals.png'>
     <img src='badges/z-anthropic_claude_101.png' alt='z-anthropic_claude_101.png'>
 </div>
-
-</details>
 
 ---
 
