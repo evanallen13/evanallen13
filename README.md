@@ -50,7 +50,12 @@ More experiments in retrieval, agents, and MCP at **[Mando'a Labs](https://githu
 
 ## Certifications
 
+<a href="https://www.credly.com/users/evan_allen"><img src="https://images.credly.com/images/86687ad2-84e0-4d7c-876e-ea6c9fe25d82/blob" alt="Microsoft Pro Badge: GitHub Copilot - Proficient" width="100"></a>
+
+**Featured:** Microsoft Pro Badge: GitHub Copilot – Proficient (Dec 2026)
+
 **GitHub:** Administration · Actions · Advanced Security · Foundations · Migrations Delivery · Azure DevOps → GitHub Migrations Delivery · Copilot: Deploying & Scaling AI in the Enterprise
+
 **Microsoft:** Azure Developer Associate · Azure Fundamentals · Azure Data Fundamentals
 
 <details>
