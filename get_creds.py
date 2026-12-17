@@ -43,10 +43,19 @@ def change_image_size(image_path, size=(256, 256)):
         img = img.resize(size)
         img.save(image_path)
         
+# Badges whose filename contains one of these strings are listed first, in this order.
+FEATURED = ["github_copilot_-_proficient"]
+
+def badge_order(name):
+    for i, key in enumerate(FEATURED):
+        if key in name:
+            return (i, name)
+    return (len(FEATURED), name)
+
 def set_creds(size=(90,90)):
     """Update README.md with badge images."""
     imgs = ""
-    badges = sorted(os.listdir("badges"))
+    badges = sorted(os.listdir("badges"), key=badge_order)
     for badge in badges:
         image_path = f"badges/{badge}"
         change_image_size(image_path, size)
