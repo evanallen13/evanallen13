@@ -59,6 +59,7 @@ More experiments in retrieval, agents, and MCP at **[Mando'a Labs](https://githu
 **Microsoft:** Azure Developer Associate · Azure Fundamentals · Azure Data Fundamentals
 
 <div id="certifications" align="left">
+    <img src='badges/microsoft_microsoft_pro_badge_github_copilot_-_proficient.png' alt='microsoft_microsoft_pro_badge_github_copilot_-_proficient.png'>
     <img src='badges/github_azuredevops_to_github_migrations_delivery_credential.png' alt='github_azuredevops_to_github_migrations_delivery_credential.png'>
     <img src='badges/github_azuredevops_to_github_migrations_partner_delivery_credential.png' alt='github_azuredevops_to_github_migrations_partner_delivery_credential.png'>
     <img src='badges/github_fy26_github_advanced_security_partner_sales_credential.png' alt='github_fy26_github_advanced_security_partner_sales_credential.png'>
@@ -66,6 +67,7 @@ More experiments in retrieval, agents, and MCP at **[Mando'a Labs](https://githu
     <img src='badges/github_fy26_github_partner_sales_professional.png' alt='github_fy26_github_partner_sales_professional.png'>
     <img src='badges/github_fy26_github_platform_partner_sales_credential.png' alt='github_fy26_github_platform_partner_sales_credential.png'>
     <img src='badges/github_fy26_github_revenue_motions_partner_sales_credential.png' alt='github_fy26_github_revenue_motions_partner_sales_credential.png'>
+    <img src='badges/github_fy27_github_strategic_partner.png' alt='github_fy27_github_strategic_partner.png'>
     <img src='badges/github_github_actions.png' alt='github_github_actions.png'>
     <img src='badges/github_github_administration.png' alt='github_github_administration.png'>
     <img src='badges/github_github_advanced_security.png' alt='github_github_advanced_security.png'>
@@ -82,7 +84,9 @@ More experiments in retrieval, agents, and MCP at **[Mando'a Labs](https://githu
     <img src='badges/github_github_partner_technical_sales_professional_credential.png' alt='github_github_partner_technical_sales_professional_credential.png'>
     <img src='badges/github_github_platform_sales_credential.png' alt='github_github_platform_sales_credential.png'>
     <img src='badges/github_github_revenue_motions_sales_credential.png' alt='github_github_revenue_motions_sales_credential.png'>
+    <img src='badges/github_github_sales_motions_sales_credential.png' alt='github_github_sales_motions_sales_credential.png'>
     <img src='badges/github_github_technical_sales_professional_credential.png' alt='github_github_technical_sales_professional_credential.png'>
+    <img src='badges/github_modernizing_enterprise_ci_cd_with_github_actions_delivery_credential.png' alt='github_modernizing_enterprise_ci_cd_with_github_actions_delivery_credential.png'>
     <img src='badges/microsoft_microsoft_certified_azure_data_fundamentals.png' alt='microsoft_microsoft_certified_azure_data_fundamentals.png'>
     <img src='badges/microsoft_microsoft_certified_azure_developer.png' alt='microsoft_microsoft_certified_azure_developer.png'>
     <img src='badges/microsoft_microsoft_certified_azure_fundamentals.png' alt='microsoft_microsoft_certified_azure_fundamentals.png'>

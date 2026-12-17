@@ -24,7 +24,7 @@ def fetch_org_badges(username):
 def download_badge_image(badge):
     """Download badge image and return local path."""
     image_url = badge["badge_template"]["image_url"]
-    badge_name = badge["badge_template"]["name"].lower().replace(" ", "_").replace(":", "")
+    badge_name = badge["badge_template"]["name"].lower().replace(" ", "_").replace(":", "").replace("/", "_")
     issuer_name = badge["issuer"]["entities"][0]["entity"]["name"].lower().replace(" ", "_").replace(":", "")
     
     if not image_url:
