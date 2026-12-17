@@ -1,30 +1,60 @@
-# Hi, I'm Evan Allen  
+# Hi, I'm Evan Allen
+
+**GitHub platform & migration consultant, now building agentic AI tooling for software delivery.**
+
+I help enterprises move onto GitHub and run it well: large-scale migrations, governance at enterprise scale, secure CI/CD with GitHub Actions, and GitHub Advanced Security. Lately I build MCP servers and RAG agents that automate GitHub administration and migration work.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-blue?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/evanallen13)
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-black?style=flat&logo=github)](https://github.com/evanallen13)
-[![Gmail](https://img.shields.io/badge/Email-Contact-red?style=flat&logo=gmail)](mailto:/evanallen13@gmail.com)
-
-[![View My Projects Org](https://img.shields.io/badge/View%20My%20Projects-181717?style=for-the-badge&logo=github&logoColor=white&color=blue)](https://github.com/MandalAutomations)
-[![Blog](https://img.shields.io/badge/Blog-Medium-12100E?style=for-the-badge&logo=medium&logoColor=white&color=black)](https://medium.com/@evanallen13)
+[![Email](https://img.shields.io/badge/Email-Contact-red?style=flat&logo=gmail)](mailto:evanallen13@gmail.com)
+[![Blog](https://img.shields.io/badge/Blog-Medium-12100E?style=flat&logo=medium&logoColor=white)](https://medium.com/@evanallen13)
+[![Mando'a Labs](https://img.shields.io/badge/Projects-Mando'a%20Labs-181717?style=flat&logo=github)](https://github.com/Mandoa-Labs)
 
 ---
 
-# GitHub, DevOps & Platform Engineering Consultant
+## Impact
 
-I help organizations modernize their software delivery by designing secure, scalable GitHub platforms and guiding teams through complex migrations, CI/CD modernization, and developer enablement.
-
-My focus areas include:
-
-- GitHub Enterprise Cloud & Enterprise Managed Users (EMU)
-- GitHub Actions and CI/CD modernization
-- GitHub Advanced Security enablement
-- Azure DevOps, GitLab, Bitbucket, and SVN migrations
-- Platform engineering, governance, and repository standards
-- Copilot adoption and AI-assisted developer workflows
+- **10,000+ repositories** migrated to GitHub from GitHub Enterprise Server, Azure DevOps, GitLab, Bitbucket, and SVN
+- **Enterprise-scale GHES → GHEC migration** of ~9,000 repos: GEI wave automation, mannequin reclaim, Git LFS recovery, and a cutover runbook
+- **500+ developers, admins, and platform engineers** trained on GitHub, Actions, GHAS, and Copilot
+- **Classic Azure Pipelines → GitHub Actions**, including AI-assisted conversion of designer pipelines the standard tooling can't migrate
+- **Enterprise governance** for GitHub Enterprise Cloud and EMU: rulesets, custom properties, identity, and access standards
+- **15% Azure cost reduction** through infrastructure optimization and automation
 
 ---
 
-### Certifications  
+## What I work on
+
+| Area | Focus |
+| --- | --- |
+| **Migrations** | GitHub Enterprise Importer, ADO / GitLab / Bitbucket / SVN / GHES → GHEC & EMU, wave planning, validation |
+| **Governance** | Enterprise & org design, rulesets, custom properties, EMU / SCIM, audit and compliance |
+| **Actions & CI/CD** | Reusable workflows, composite actions, environments & approvals, OIDC, self-hosted runners on Kubernetes |
+| **Security** | GitHub Advanced Security rollout: secret scanning & push protection, code scanning, Dependabot, supply-chain hardening |
+| **AI & agents** | Copilot adoption and governance, MCP servers for GitHub administration, RAG agents, local LLMs |
+
+---
+
+## Featured work
+
+| Project | What it is |
+| --- | --- |
+| [todo-mcp](https://github.com/Mandoa-Labs/todo-mcp) | MCP server with OpenTelemetry tracing for agent observability |
+| [BM-25-Search](https://github.com/Mandoa-Labs/BM-25-Search) | MCP server and CLI for BM25 keyword search over a Markdown corpus |
+| [GitHub-Documentation-Rag-Agent](https://github.com/Mandoa-Labs/GitHub-Documentation-Rag-Agent) | RAG agent over GitHub's docs using local Ollama embeddings and pgvector |
+| [Ollama-Devcontainer](https://github.com/Mandoa-Labs/Ollama-Devcontainer) | Dev Container template for Python with local LLMs via Ollama |
+| [beskar](https://github.com/Mandoa-Labs/beskar) | Rust CLI for project scaffolding, database management, and docs generation |
+
+More experiments in retrieval, agents, and MCP at **[Mando'a Labs](https://github.com/Mandoa-Labs)**.
+
+---
+
+## Certifications
+
+**GitHub:** Administration · Actions · Advanced Security · Foundations · Migrations Delivery · Azure DevOps → GitHub Migrations Delivery · Copilot: Deploying & Scaling AI in the Enterprise
+**Microsoft:** Azure Developer Associate · Azure Fundamentals · Azure Data Fundamentals
+
+<details>
+<summary>All credentials (auto-updated from Credly)</summary>
 
 <div id="certifications" align="left">
     <img src='badges/github_azuredevops_to_github_migrations_delivery_credential.png' alt='github_azuredevops_to_github_migrations_delivery_credential.png'>
@@ -57,55 +87,16 @@ My focus areas include:
     <img src='badges/z-anthropic_claude_101.png' alt='z-anthropic_claude_101.png'>
 </div>
 
----
-
-## What I Do
-
-### GitHub Enterprise & Platform Strategy
-- Design and implement GitHub Enterprise Cloud environments for large organizations
-- Lead GitHub Enterprise Cloud → EMU migration planning and adoption
-- Build governance models using repository rulesets, custom properties, branch protections, and automation
-- Create scalable standards for enterprise repository management, identity, and access
-- Help organizations establish secure developer platforms with repeatable best practices
-
-### GitHub Actions & CI/CD Modernization
-- Architect GitHub Actions workflows and reusable automation patterns
-- Migrate pipelines from Azure DevOps, GitLab CI, Jenkins, Bitbucket, and other legacy systems
-- Build secure release pipelines with environments, approvals, secrets, and deployment gates
-- Develop custom GitHub Actions, composite actions, and migration tooling
-- Improve developer productivity through faster, more reliable automation
-
-### AI & Developer Productivity
-- Help teams adopt GitHub Copilot effectively and responsibly
-- Build local AI-assisted tooling for software modernization and migration scenarios
-- Explore local Meta Llama workflows that convert GitLab CI pipelines into GitHub Actions workflows while keeping all data on-device
-- Architect and develop MCP (Model Context Protocol) servers that automate complex GitHub administration tasks, enabling teams to streamline org-level operations, enforce governance policies, and manage repositories at scale through intelligent, AI-driven workflows
-
-### GitHub Advanced Security & DevSecOps
-- Deliver GitHub Advanced Security enablement and training
-- Implement code scanning, secret scanning, Dependabot, and security governance
-- Create enterprise-wide playbooks for GitHub Advanced Security rollout
-- Design policy-driven security automation using repository metadata and custom properties
+</details>
 
 ---
 
-## Impact
-
-- Migrated 10,000+ repositories from Azure DevOps, GitLab, Bitbucket, and SVN to GitHub
-- Delivered GitHub training and enablement sessions to 500+ developers, administrators, and platform teams
-- Designed enterprise governance standards for GitHub Enterprise Cloud and EMU environments
-- Built and optimized CI/CD pipelines that improved release speed, consistency, and security
-- Reduced Azure cloud costs by 15% through infrastructure optimization and automation
-
----
-
-## Technical Expertise
+## Tech
 
 ```text
-GitHub Enterprise Cloud | EMU | GitHub Actions | GitHub Advanced Security
-GitHub Copilot | Codespaces | Azure DevOps | GitLab | Bitbucket | SVN
-Azure | Kubernetes | Docker | Terraform | Python | PowerShell
-GraphQL | REST APIs | CI/CD | DevSecOps | Platform Engineering
+GitHub Enterprise Cloud | EMU | GHES | GitHub Actions | GitHub Advanced Security | Copilot
+Azure DevOps | GitLab | Bitbucket | Azure | Kubernetes | Docker | Terraform
+Python | Rust | PowerShell | GraphQL & REST APIs | MCP | RAG | Ollama | pgvector
 ```
 
----
+*This is the way.*
