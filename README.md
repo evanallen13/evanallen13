@@ -13,12 +13,10 @@ I help enterprises move onto GitHub and run it well: large-scale migrations, gov
 
 ## Impact
 
-- **10,000+ repositories** migrated to GitHub from GitHub Enterprise Server, Azure DevOps, GitLab, Bitbucket, and SVN
-- **Enterprise-scale GHES → GHEC migration** of ~9,000 repos: GEI wave automation, mannequin reclaim, Git LFS recovery, and a cutover runbook
+- **150,000+ repositories** migrated to GitHub from GitHub Enterprise Server, Azure DevOps, GitLab, Bitbucket, and SVN
 - **500+ developers, admins, and platform engineers** trained on GitHub, Actions, GHAS, and Copilot
 - **Classic Azure Pipelines → GitHub Actions**, including AI-assisted conversion of designer pipelines the standard tooling can't migrate
 - **Enterprise governance** for GitHub Enterprise Cloud and EMU: rulesets, custom properties, identity, and access standards
-- **15% Azure cost reduction** through infrastructure optimization and automation
 
 ---
 
